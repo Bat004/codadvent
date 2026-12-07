@@ -35,5 +35,6 @@ public final class SockMatcher {
 
     public static boolean isPair(Sock a, Sock b) {
         return computeCompatibilityScore(a, b) >= PERFECT_MATCH_SCORE;
+        // >= au lieu de == car on accepte les scores supérieurs ou égaux au score parfait
     }
 }
