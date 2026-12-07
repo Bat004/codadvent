@@ -1,0 +1,23 @@
+# Dépendances et sorties JavaScript
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Dépendances et sorties PHP
+**/vendor/
+
+# Sorties Java / Maven
+**/target/
+
+# Sorties .NET
+**/bin/
+**/obj/
+
+# IDE
+.idea/
+**/.idea/
+.vscode/
+
+# Système
+.DS_Store
+Thumbs.db
