@@ -1,5 +1,8 @@
 package sockmatch;
 
+import java.util.List;
+import java.util.function.ToIntFunction;
+
 public final class SockMatcher {
     private static final int PATTERN_WEIGHT = 25;
     private static final int COLOR_WEIGHT = 20;
@@ -11,30 +14,44 @@ public final class SockMatcher {
     private static final int MATCH_BONUS = 5;
     private static final int PERFECT_MATCH_SCORE = 100;
 
+    private static final List<Scorer> SCORERS = List.of(
+            points(Sock::hasSamePattern, PATTERN_WEIGHT),
+            points(Sock::hasSameColor, COLOR_WEIGHT),
+            points(Sock::hasSameMaterial, MATERIAL_WEIGHT),
+            closenessScore(Sock::size, SIZE_WEIGHT, SIZE_PENALTY_PER_POINT),
+            closenessScore(Sock::warmth, WARMTH_WEIGHT, WARMTH_PENALTY_PER_POINT),
+            points(Sock::seemsIdentical, MATCH_BONUS)
+    );
+
+    private SockMatcher() {
+        /* This utility class should not be instantiated */
+    }
+
     private static int computeCompatibilityScore(Sock a, Sock b) {
-        int score = 0;
+        return SCORERS.stream()
+                .mapToInt(s -> s.score(a, b))
+                .sum();
+    }
 
-        boolean samePattern = a.pattern().equals(b.pattern());
-        boolean sameColor = a.color().equals(b.color());
-        boolean sameMaterial = a.material().equals(b.material());
-        boolean sameSize = a.size() == b.size();
-        boolean sameWarmth = a.warmth() == b.warmth();
+    private static Scorer points(Matcher matcher, int score) {
+        return (a, b) -> matcher.match(a, b) ? score : 0;
+    }
 
-        score += samePattern ? PATTERN_WEIGHT : 0;
-        score += sameColor ? COLOR_WEIGHT : 0;
-        score += sameMaterial ? MATERIAL_WEIGHT : 0;
-        score += Math.max(0, SIZE_WEIGHT - Math.abs(a.size() - b.size()) * SIZE_PENALTY_PER_POINT);
-        score += Math.max(0, WARMTH_WEIGHT - Math.abs(a.warmth() - b.warmth()) * WARMTH_PENALTY_PER_POINT);
-
-        if (samePattern && sameColor && sameMaterial && sameSize && sameWarmth) {
-            score += MATCH_BONUS;
-        }
-
-        return score;
+    private static Scorer closenessScore(ToIntFunction<Sock> value, int weight, int penaltyPerPoint) {
+        return (a, b) -> Math.max(0, weight - Math.abs(value.applyAsInt(a) - value.applyAsInt(b)) * penaltyPerPoint);
     }
 
     public static boolean isPair(Sock a, Sock b) {
         return computeCompatibilityScore(a, b) >= PERFECT_MATCH_SCORE;
-        // >= au lieu de == car on accepte les scores supérieurs ou égaux au score parfait
+    }
+
+    @FunctionalInterface
+    private interface Scorer {
+        int score(Sock a, Sock b);
+    }
+
+    @FunctionalInterface
+    private interface Matcher {
+        boolean match(Sock a, Sock b);
     }
 }
