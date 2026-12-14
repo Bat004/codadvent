@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="c3aaef87-a43e-4ad3-8b8f-956c888c0b7a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/day-07-src/untitled/src/main/java/boulangerie/Boulangerie.java" beforeDir="false" afterPath="$PROJECT_DIR$/day-07-src/untitled/src/main/java/boulangerie/Boulangerie.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/day-07-src/untitled/src/main/java/boulangerie/BoulangerieCorrection.java" beforeDir="false" afterPath="$PROJECT_DIR$/day-07-src/untitled/src/main/java/boulangerie/BoulangerieCorrection.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -14,7 +17,7 @@
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/day-07-src/untitled" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -22,35 +25,35 @@
     &quot;assignee&quot;: &quot;Bat004&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Bat004/codadvent&quot;,
-    &quot;accountId&quot;: &quot;1942cdbc-62a3-40e9-912d-c248f3a8427a&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Bat004/ExoParser.git",
+    "accountId": "1942cdbc-62a3-40e9-912d-c248f3a8427a"
   }
-}</component>
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.732300194341432" />
-      <entry key="MS500" value="4.2843717343511205" />
-      <entry key="S2" value="10.626958691935492" />
-      <entry key="S5" value="19.08928987989293" />
-      <entry key="S10" value="27.2406416455358" />
-      <entry key="S30" value="48.82876639427597" />
-      <entry key="S60" value="66.34801753692122" />
-      <entry key="M2" value="80.62209395548203" />
-      <entry key="M5" value="91.95172625552165" />
-      <entry key="M10" value="96.3099114101097" />
-      <entry key="M15" value="97.83506603636489" />
-      <entry key="M30" value="99.39808464880448" />
-      <entry key="H1" value="100.19411455029186" />
-      <entry key="H2" value="100.59581702053873" />
-      <entry key="H4" value="100.79759740136126" />
-      <entry key="D1" value="100.9662229349741" />
-      <entry key="W1" value="100.99517364346013" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000001485" />
+      <entry key="S5" value="1.0000073920195347" />
+      <entry key="S10" value="1.0027188268673566" />
+      <entry key="S30" value="1.1395860058462186" />
+      <entry key="S60" value="1.410749910189523" />
+      <entry key="M2" value="4.0010232493925795" />
+      <entry key="M5" value="33.59056077771849" />
+      <entry key="M10" value="78.29098605899543" />
+      <entry key="M15" value="104.43383425445391" />
+      <entry key="M30" value="139.61527482713896" />
+      <entry key="H1" value="161.5447657302512" />
+      <entry key="H2" value="173.7978975500526" />
+      <entry key="H4" value="180.27582104447436" />
+      <entry key="D1" value="185.86180586794592" />
+      <entry key="W1" value="186.8369670558899" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -72,23 +75,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.687251026698255" />
-      <entry key="MS500" value="4.262849473687662" />
-      <entry key="S2" value="10.614943421110553" />
-      <entry key="S5" value="19.08092154337084" />
-      <entry key="S10" value="27.23452967910621" />
-      <entry key="S30" value="48.8248707727317" />
-      <entry key="S60" value="66.34531957323401" />
-      <entry key="M2" value="80.62044257752632" />
-      <entry key="M5" value="91.9509703259831" />
-      <entry key="M10" value="96.30951516258422" />
-      <entry key="M15" value="97.83479761087747" />
-      <entry key="M30" value="99.3979482542112" />
-      <entry key="H1" value="100.19404579764044" />
-      <entry key="H2" value="100.59578250411869" />
-      <entry key="H4" value="100.7975801079694" />
-      <entry key="D1" value="100.96622004784224" />
-      <entry key="W1" value="100.99517323089248" />
+      <entry key="MS100" value="0.03491522306475687" />
+      <entry key="MS500" value="0.5112142653049612" />
+      <entry key="S2" value="0.8455722873775914" />
+      <entry key="S5" value="0.9351104433728746" />
+      <entry key="S10" value="0.9693791621453027" />
+      <entry key="S30" value="1.1222397402887752" />
+      <entry key="S60" value="1.396744241109369" />
+      <entry key="M2" value="3.9912328038970823" />
+      <entry key="M5" value="33.585385056502325" />
+      <entry key="M10" value="78.28798715027733" />
+      <entry key="M15" value="104.43170552440772" />
+      <entry key="M30" value="139.61413093785097" />
+      <entry key="H1" value="161.54417040462374" />
+      <entry key="H2" value="173.79759352693725" />
+      <entry key="H4" value="180.27566737290192" />
+      <entry key="D1" value="185.86178001924586" />
+      <entry key="W1" value="186.83696335733686" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,9 +111,15 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/bat/Bureau/Code/Codemon/codadvent/day-07-src/java/pom.xml",
+    "last_opened_file_path": "/home/bat/Bureau/Code/Codemon/codadvent",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm"
   }
 }]]></component>
